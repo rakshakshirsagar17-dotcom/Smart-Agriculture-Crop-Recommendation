@@ -1,0 +1,457 @@
+/* LoginPage.css */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+:root {
+  --primary: #2e7d32;
+  --primary-light: #4caf50;
+  --primary-dark: #1b5e20;
+  --secondary: #fbc02d;
+  --text-main: #1a1a1a;
+  --text-muted: #666666;
+  --bg-card: rgba(255, 255, 255, 0.75);
+  --border-glass: rgba(255, 255, 255, 0.3);
+  --blur: 20px;
+}
+.dark {
+  --text-main: #f5f5f5;
+  --text-muted: #a0a0a0;
+  --bg-card: rgba(25, 25, 25, 0.75);
+  --border-glass: rgba(255, 255, 255, 0.08);
+  --blur: 30px;
+}
+.auth-page {
+  min-height: 100vh;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Inter', sans-serif;
+  color: var(--text-main);
+  position: relative;
+  overflow: hidden;
+}
+.auth-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  z-index: -2;
+}
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, rgba(27, 94, 32, 0.45), rgba(0, 0, 0, 0.65));
+  z-index: -1;
+}
+/* 🔥 Alignment Fix */
+.login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-box {
+  width: 380px;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+}
+
+/* Tabs proper spacing */
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+/* Input spacing */
+.input-box {
+  margin: 10px 0;
+}
+
+/* Button spacing */
+.login-btn {
+  margin-top: 15px;
+}
+/* Theme Toggle */
+.theme-toggle {
+  position: fixed;
+  top: 2rem;
+  right: 2rem;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  border: 1px solid var(--border-glass);
+  background: var(--bg-card);
+  backdrop-filter: blur(var(--blur));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: var(--text-main);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  z-index: 100;
+}
+/* Back Button */
+.back-btn {
+  position: fixed;
+  top: 2rem;
+  left: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 0.8rem 1.4rem;
+  border-radius: 50px;
+  background: var(--bg-card);
+  backdrop-filter: blur(var(--blur));
+  border: 1px solid var(--border-glass);
+  color: var(--text-main);
+  text-decoration: none;
+  font-weight: 500;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  z-index: 100;
+  transition: all 0.3s ease;
+}
+.back-btn:hover {
+  background: var(--primary);
+  color: white;
+  transform: translateX(-5px);
+}
+/* Auth Card */
+.auth-wrapper {
+  width: 100%;
+  max-width: 480px;
+  padding: 2rem;
+  z-index: 10;
+}
+.auth-card {
+  background: var(--bg-card);
+  backdrop-filter: blur(var(--blur));
+  border: 1px solid var(--border-glass);
+  border-radius: 32px;
+  padding: 3rem;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+}
+.auth-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #4caf50;
+  margin-bottom: 2rem;
+}
+.logo-icon {
+  color: #81c784;
+}
+.auth-tabs {
+  display: flex;
+  background: rgba(0, 0, 0, 0.06);
+  padding: 6px;
+  border-radius: 16px;
+}
+.dark .auth-tabs {
+  background: rgba(255, 255, 255, 0.06);
+}
+.tab-btn {
+  flex: 1;
+  padding: 0.9rem;
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+.tab-btn.active {
+  background: var(--primary);
+  color: white;
+  box-shadow: 0 4px 15px rgba(46, 125, 50, 0.3);
+}
+/* Form */
+.form-group {
+  margin-bottom: 1.5rem;
+}
+.form-group label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 0.6rem;
+  color: var(--text-muted);
+}
+.input-group {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.input-icon {
+  position: absolute;
+  left: 1.25rem;
+  color: var(--text-muted);
+}
+.input-group input {
+  width: 100%;
+  background: rgba(0, 0, 0, 0.04);
+  border: 2px solid transparent;
+  padding: 1rem 1rem 1rem 3.5rem;
+  border-radius: 16px;
+  font-size: 1rem;
+  color: var(--text-main);
+  transition: all 0.3s ease;
+}
+.dark .input-group input {
+  background: rgba(255, 255, 255, 0.04);
+}
+.input-group input:focus {
+  outline: none;
+  background: transparent;
+  border-color: var(--primary-light);
+  box-shadow: 0 0 0 4px rgba(76, 175, 80, 0.15);
+}
+.eye-btn {
+  position: absolute;
+  right: 1.25rem;
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+}
+.form-extra {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  font-size: 0.9rem;
+}
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  color: var(--text-muted);
+}
+.form-extra a {
+  color: var(--primary-light);
+  text-decoration: none;
+  font-weight: 600;
+}
+.submit-btn {
+  width: 100%;
+  padding: 1.1rem;
+  border-radius: 16px;
+  border: none;
+  background: linear-gradient(135deg, var(--primary), var(--primary-light));
+  color: white;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 10px 20px -5px rgba(46, 125, 50, 0.4);
+}
+.admin-zone {
+  margin-top: 1.5rem;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+.admin-link {
+  color: var(--secondary);
+  font-weight: 700;
+  text-decoration: none;
+}
+/* Divider */
+.social-divider {
+  margin: 2.5rem 0;
+  position: relative;
+  text-align: center;
+}
+.social-divider::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background: var(--border-glass);
+}
+.social-divider span {
+  position: relative;
+  background: transparent;
+  padding: 0 1rem;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  background-color: transparent; /* Since parent is glass, we want this to look clean */
+}
+.social-btns {
+  display: flex;
+  justify-content: center;
+  gap: 1.25rem;
+}
+.social-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  border: 1px solid var(--border-glass);
+  background: rgba(255, 255, 255, 0.05);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-main);
+  transition: all 0.3s ease;
+}
+.social-icon:hover {
+  background: var(--bg-card);
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media (max-width: 600px) {
+  .auth-card {
+    padding: 2rem;
+  }
+  
+  .back-btn span {
+    display: none;
+  }
+  
+  .back-btn {
+    padding: 0.8rem;
+    border-radius: 50%;
+  }
+}
+/* 🔥 Center full page */
+.auth-page {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Wrapper center */
+.auth-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+/* Card proper size */
+.auth-card {
+  width: 400px;
+  padding: 25px;
+  border-radius: 20px;
+  text-align: center;
+}
+
+/* Tabs spacing */
+.auth-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+/* Input spacing */
+.input-group {
+  margin: 10px 0;
+}
+
+/* Button spacing */
+.submit-btn {
+  margin-top: 15px;
+}
+
+/* Social buttons */
+.social-btns {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 15px;
+}
+/* Input group proper alignment */
+.input-group {
+  display: flex;
+  align-items: center;
+  background: #f1f1f1;
+  padding: 12px;
+  border-radius: 12px;
+  margin: 10px 0;
+  position: relative;
+}
+
+/* Icon left side */
+.input-icon {
+  margin-right: 10px;
+  color: #555;
+}
+
+/* Input styling */
+.input-group input {
+  border: none;
+  outline: none;
+  background: transparent;
+  width: 100%;
+  font-size: 14px;
+}
+
+/* Eye icon inside box */
+.eye-icon {
+  position: absolute;
+  right: 10px;
+  cursor: pointer;
+  color: #555;
+}
+/* Tabs buttons */
+.auth-tabs button {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 20px;
+  background: #ddd;
+  cursor: pointer;
+}
+
+/* Active tab */
+.auth-tabs .active {
+  background: green;
+  color: white;
+}
+.auth-tabs button:hover {
+  background: lightgreen;
+}
+/* 🔥 Social icons box remove */
+.social-btns button {
+  background: transparent;  
+  border: none;             
+  outline: none;
+  padding: 10px;
+  cursor: pointer;
+}
+
+/* icon styling */
+.social-btns button svg {
+  width: 24px;
+  height: 24px;
+  color: #333;
+}
+.social-btns button:hover svg {
+  color: green;
+  transform: scale(1.2);
+  transition: 0.2s;
+}

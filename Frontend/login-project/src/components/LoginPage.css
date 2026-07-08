@@ -1,0 +1,157 @@
+/* LoginPage.css */
+
+/* RESET */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* BACKGROUND */
+.login-container {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;   /* CENTER HORIZONTALLY */
+  align-items: center;       /* CENTER VERTICALLY */
+  background: url('../assets/login-bg.png') no-repeat center center;
+  background-size: cover;
+  position: relative;
+}
+
+/* CARD */
+.card {
+  width: 380px;
+  padding: 30px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* LOGO */
+.logo {
+  color: green;
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+/* TOGGLE */
+.toggle {
+  display: flex;
+  background: #ddd;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+
+.toggle button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 20px;
+  background: transparent;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.toggle .active {
+  background: green;
+  color: white;
+}
+
+/* INPUT */
+.form input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 12px;
+  border: none;
+  background: #f1f1f1;
+  outline: none;
+}
+
+/* FORGOT */
+.forgot {
+  text-align: right;
+  font-size: 13px;
+  color: green;
+  cursor: pointer;
+}
+
+.forgot:hover {
+  text-decoration: underline;
+}
+
+/* BUTTON */
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background: green;
+  color: white;
+  border: none;
+  border-radius: 15px;
+  margin-top: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 5px 15px rgba(0,128,0,0.3);
+}
+
+.login-btn:hover {
+  background: darkgreen;
+  transform: scale(1.03);
+}
+
+/* WARNING */
+.warning {
+  color: orangered;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+/* ICONS */
+.icons {
+  margin-top: 12px;
+}
+
+.icons span {
+  margin: 0 10px;
+  font-size: 22px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.icons span:hover {
+  transform: scale(1.2);
+  color: green;
+}
+
+/* THEME BUTTON */
+.theme-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  padding: 14px;
+  font-size: 20px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255,255,255,0.7);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.theme-btn:hover {
+  transform: scale(1.1);
+}
+
+/* DARK MODE */
+.dark .card {
+  background: rgba(30, 30, 30, 0.85);
+  color: white;
+}
+
+.dark input {
+  background: #333;
+  color: white;
+}
