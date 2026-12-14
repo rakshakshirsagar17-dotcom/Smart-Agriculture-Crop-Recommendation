@@ -16,6 +16,32 @@ The main objective is to support smart farming and improve agricultural producti
 - **User-Friendly Interface:** Simple and interactive web interface.
 - **Database Integration:** Stores application data using MySQL.
 
+## 📸 Project Screenshots
+
+### 1. Login / Signup Page
+![Login and Signup](screenshots/login-signup.png)
+
+### 2. Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### 3. Crop Recommendation
+![Crop Recommendation](screenshots/crop-recommendation.png)
+
+### 4. History
+![History](screenshots/history.png)
+
+### 5. Yield Prediction
+![Yield Prediction](screenshots/yield-prediction.png)
+
+### 6. What-If Analysis
+![What-If Analysis](screenshots/what-if-analysis.png)
+
+### 7. Profile
+![Profile](screenshots/profile.png)
+
+### 8. Settings
+![Settings](screenshots/settings.png)
+
 ## Technologies Used
 
 ### Frontend
@@ -118,11 +144,11 @@ Frontend runs at:
 
 `http://localhost:3000`
 
-## 💡 Project Objective
+## Project Objective
 
 The objective of this project is to use Machine Learning and web technologies to support farmers in selecting suitable crops and estimating crop production.
 
-## 👩‍💻 Developed By
+## Developed By
 
 **Raksha Ganesh Kshirsagar**
 
