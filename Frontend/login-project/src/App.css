@@ -36,3 +36,119 @@
     transform: rotate(360deg);
   }
 }
+/* Dashboard Hero Banner */
+.dashboard-hero {
+  background: linear-gradient(120deg, #2E7D32, #1B5E20 60%, #EF8354);
+  color: white;
+  padding: 45px 40px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.dashboard-hero::before {
+  content: '';
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  background: rgba(255,255,255,0.08);
+  border-radius: 50%;
+  top: -120px;
+  left: -80px;
+}
+
+.dashboard-hero h1 {
+  margin: 0;
+  font-size: 30px;
+  z-index: 1;
+  position: relative;
+}
+
+.dashboard-hero p {
+  margin-top: 8px;
+  opacity: 0.9;
+  z-index: 1;
+  position: relative;
+}
+
+/* Dashboard Stat Cards - New Style */
+.dash-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 22px;
+  margin-top: 25px;
+}
+
+.dash-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 22px;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dash-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.dash-card-icon {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  flex-shrink: 0;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.dash-card-label {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: #555;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.dash-card-value {
+  margin: 4px 0 0 0;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+/* Quick Actions */
+.dash-quick-links {
+  margin-top: 40px;
+}
+
+.dash-quick-links h3 {
+  color: var(--primary-brown);
+  margin-bottom: 15px;
+}
+
+.quick-links-row {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.quick-link-btn {
+  color: white;
+  padding: 14px 26px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.quick-link-btn:hover {
+  transform: translateY(-3px);
+  opacity: 0.92;
+}

@@ -1,5 +1,21 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# React
 node_modules/
 build/
-*.pyc
-__pycache__/
+
+# Environment variables
 .env
+
+# User uploads
+Backend/uploads/
+
+# VS Code
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
